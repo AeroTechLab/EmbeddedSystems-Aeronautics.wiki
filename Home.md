@@ -1,3 +1,5 @@
+# WORK IN PROGRESS!!
+
 # Welcome to the EmbeddedSystems-Aeronautics wiki!
 
 In this Wiki you will find directions that must be followed to make a project delivery. Keep in mind that you can also take a look at the teachers' project deliveries to get a little inspiration and also understand what is being asked of the teams to be done with their projects.
@@ -63,5 +65,3 @@ _Projects that are **based** on Arduino-like solutions **will not** be accepted.
 - Linux 
 - Terminal usage
 - 
-
-# WORK IN PROGRESS!!
